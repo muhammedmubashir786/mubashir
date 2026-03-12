@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "interactive-portfolio": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "983e2d3e464dcf4a113500c3de9efd47e6ed985b81ccbb8b44f30851b003cf75"
+    }
+  }
+}
